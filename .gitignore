@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.env
+backend/.env
+backend/logs/
+
+# Environment variables and secrets
+.env.*
+!.env.example
+backend/.env.*
+!backend/.env.example
+
+# System files
+.DS_Store
